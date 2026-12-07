@@ -8,7 +8,7 @@ import { migrate } from '../packages/database/schema.js'
 
 test('a fresh checkout creates missing database parents and persists data across reopening', async () => {
   const root = await mkdtemp(join(tmpdir(), 'asterwell-filesystem-'))
-  const dataDir = join(root, 'missing-parent', '.data', 'postgres')
+  const dataDir = join(root, 'missing-parent', '.data', 'pglite')
   let db
   try {
     db = await createDatabase({ dataDir })

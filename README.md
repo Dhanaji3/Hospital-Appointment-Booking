@@ -55,7 +55,7 @@ The apps' development/build scripts read the root `.env`; database scripts use
 Node's `--env-file-if-exists=.env`. Production start processes need explicitly injected
 runtime variables from a secret manager; do not assume `.env` is read on start.
 
-Embedded **PGlite is development/test only**, stored locally under `.data/`.
+Embedded **PGlite is development/test only**, stored locally under `.data/pglite/`.
 Never share its on-disk directory between processes, use it for production, or
 treat it as proof of external PostgreSQL concurrency behavior. Use external
 PostgreSQL and verify migrations, constraints, transactions, and locking there

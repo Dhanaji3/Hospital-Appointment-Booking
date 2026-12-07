@@ -78,7 +78,7 @@ The public backend uses `packages/contracts` to validate inputs and `packages/da
 | `rate_limits`                      | Database-backed authentication counters keyed by hashed identifiers                                 |
 | `schema_migrations`                | Applied schema versions; migrations are idempotent                                                  |
 
-Development data persists in `.data/postgres/`; missing folders are created automatically.
+Development PGlite data persists in `.data/pglite/`; missing folders are created automatically.
 Do not open the same on-disk PGlite directory from multiple processes or delete it while running.
 
 ## API groups

@@ -6,7 +6,7 @@ export default defineNuxtConfig({
   runtimeConfig: {
     siteUrl: 'http://localhost:3000', sessionSecret: '',
     databaseUrl: process.env.DATABASE_URL || '',
-    databaseDataDir: fileURLToPath(new URL('../../.data/postgres', import.meta.url)),
+    databaseDataDir: fileURLToPath(new URL('../../.data/pglite', import.meta.url)),
     demoMode: process.env.NUXT_DEMO_MODE === 'true' || process.env.NODE_ENV !== 'production'
   },
   routeRules: {
