@@ -1,0 +1,9 @@
+{
+  "name": "@asterwell/staff", "private": true, "type": "module",
+  "scripts": {
+    "dev": "nuxt dev --host 127.0.0.1 --port 3002 --dotenv ../../.env",
+    "build": "nuxt build --dotenv ../../.env",
+    "start": "node .output/server/index.mjs"
+  },
+  "dependencies": { "@asterwell/contracts": "workspace:*", "nuxt": "4.6.3", "vue": "^3.5.22", "vue-router": "^4.5.1" }
+}

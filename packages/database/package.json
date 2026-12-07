@@ -1,0 +1,5 @@
+{
+  "name": "@asterwell/database", "private": true, "type": "module",
+  "exports": { ".": "./index.js", "./services": "./services.js", "./security": "./security.js", "./schema": "./schema.js", "./seed": "./seed.js" },
+  "dependencies": { "@asterwell/contracts": "workspace:*", "@electric-sql/pglite": "0.5.13", "pg": "8.23.1" }
+}
